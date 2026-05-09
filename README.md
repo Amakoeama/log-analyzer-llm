@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # NLP Log Analyzer (LLM & Rule-Based)
 
 ## Overview
