@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NLP & LLM-Powered Log Analyzer | Amakoe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 { color: #38bdf8; }
+        h2 { color: #7dd3fc; }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        code {
+            display: block;
+            background: #020617;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            color: #22c55e;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>NLP & LLM-Powered Log Analyzer for System Monitoring</h1>
+    <p><strong>Author:</strong> Amakoe</p>
+
+    <div class="card">
+        <h2>Overview</h2>
+        <p>
+            This project compares a rule-based log analyzer with an LLM-powered analyzer to demonstrate how large language models enhance log interpretation and improve system monitoring.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Problem & Value</h2>
+        <p>
+            Traditional log monitoring systems rely on static rules and often provide limited insight into system failures. This makes it difficult for engineers to quickly diagnose issues and take corrective action.
+        </p>
+        <p>
+        <p>
+            This project compares a traditional rule-based log analyzer with an LLM-powered analyzer to demonstrate how large language models can enhance log analysis. While rule-based systems provide basic classification, the LLM generates structured insights, assigns severity levels, and recommends actionable solutions in real time.
+        </p>
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>How It Works</h2>
+        <ul>
+            <li>Rule-based system parses logs using regex and keyword matching</li>
+            <li>LLM system analyzes logs using a locally hosted model (Ollama + Gemma)</li>
+            <li>Outputs structured JSON including severity, summary, and recommended actions</li>
+            <li>Evaluation module compares both approaches</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Example Output</h2>
+
+        <h3>Input Log</h3>
+        <code>2026-04-01 ERROR Failed to connect to database</code>
+
+        <h3>Rule-Based Analyzer</h3>
+        <code>
+Category: Error
+Tags: error
+Message: Failed to connect to database
+        </code>
+
+        <h3>LLM Analyzer</h3>
+        <code>
+Error Type: ERROR
+Severity: High
+Summary: Failed to connect to database
+Recommended Action: Check the database connection string and ensure that the database is running.
+        </code>
+
+        <h3>Evaluation</h3>
+        <code>
+Rule-Based Score: 7/10
+LLM Score: 9/10
+Conclusion: LLM provides deeper and more actionable insights.
+        </code>
+
+    </div>
+
+    <div class="card">
+        <h2>Key Insight</h2>
+        <p>
+            Rule-based systems provide consistent but limited outputs, while LLM-based systems generate richer, context-aware insights. Outputs may vary slightly due to the probabilistic nature of LLMs.
+        </p>
+    </div>
+
+
+    <div class="card">
+        <h2>Future Direction</h2>
+        <p>
+            This system can be extended into CI/CD pipelines for automated monitoring, enabling detection of critical issues before deployment.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Why This Project Stands Out</h2>
+        <ul>
+            <li>Combines rule-based systems with LLM-based reasoning</li>
+            <li>Demonstrates practical use of local LLMs (Ollama)</li>
+            <li>Includes an evaluation framework to compare approaches</li>
+            <li>Designed with real-world system and DevOps monitoring use cases in mind</li>
+        </ul>
+    </div>
+
+
+</div>
+
+</body>
+</html>
